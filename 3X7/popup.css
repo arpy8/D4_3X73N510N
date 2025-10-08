@@ -1,0 +1,86 @@
+:root {
+  /* Global variables */
+  --foreground-color: #05339C;
+  --secondary-color: #fef3e2;
+  --background-color: #0a66c2;
+  --border-color: #05339C;
+  --hover-background-color: #fce3be;
+
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: var(--secondary-color);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 0px;
+}
+
+/* Handle on hover */
+/* ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+} */
+
+html {
+  border: 3px solid var(--secondary-color);
+  border-right: 0px solid var(--secondary-color);
+}
+
+body {
+  font-family: sans-serif;
+  width: 300px;
+  margin: 10px;
+  color: var(--foreground-color);
+  background: var(--background-color);
+}
+
+pre {
+  padding: 10px;
+  border-radius: 5px;
+  color: var(--border-color);
+  background: var(--secondary-color);
+  border: 3px solid var(--border-color);
+  border-radius: 5px;
+  overflow-x: auto;
+  font-size: 12px;
+}
+
+button {
+  color: var(--foreground-color);
+  background: var(--secondary-color);
+  border: 3px solid var(--border-color);
+  border-radius: 5px;
+  padding: 5px 15px;
+  /* margin: 0% 1% ; */
+  overflow-x: auto;
+  cursor: pointer;
+  width: 48%;
+}
+
+a {
+  padding-top: 20px;
+  width: 48%;
+  font-size: 13px;
+  color: var(--secondary-color);
+}
+
+button:hover {
+  background: var(--hover-background-color);
+}
+
+img {
+  padding-bottom: 10px;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+}
